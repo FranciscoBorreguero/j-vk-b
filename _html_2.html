@@ -1,0 +1,182 @@
+<html>
+    <body>
+        <style>
+            body {
+                font-family: 'Segoe UI', sans-serif;
+                margin: 0;
+                background: rgb(6, 6, 27);
+                color: white;
+            }
+            header {
+                position: relative;
+                z-index: 1;
+                background: linear-gradient(100deg, #1c2747, #030614);
+                text-align: center;
+                padding: 0px 0px;
+                border-radius: 0px 0px 15px 15px;
+            }
+            header h1 {
+                background: linear-gradient(to right, #245caf, #050235);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                padding: 40px;
+                font-weight: bold;
+                font-size: 60px;
+            }
+            nav {
+                background: linear-gradient(135deg, #0d0b24, #253758);
+                padding: 20px;
+                border-radius: 15px;
+            }
+            nav a {
+                color: white;
+                margin: 0 15px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            nav a:hover {
+                color: #1d3686;
+            }
+            div ol {
+                line-height: 1.8;
+                font-size: 18px;
+            }
+            table {
+                border-radius: 10px;
+                overflow: hidden;
+                width: 75%;
+                margin: 20px auto;
+                border-collapse: separate;
+                border-spacing: 0;
+            }
+            th, td {
+                border-collapse: separate;
+                border: 1px solid rgb(3, 3, 56);
+                background-color: rgb(102, 124, 221);
+                color: black;
+                overflow: hidden;
+                padding: 10px;
+                border-spacing: 0;
+                text-align: center;
+            }
+            th {
+                border-collapse: separate;
+                overflow: hidden;
+                border-spacing: 0;
+                background-color: #151461;
+                color: white;
+            }
+            th:first-child {
+                border-top-left-radius: 10px;
+            }
+            th:last-child {
+                border-top-right-radius: 10px;
+            }
+            footer {
+                position: relative;
+                z-index: 1;
+                background: linear-gradient(135deg, #0a0820, #201d55);
+                text-align: center;
+                padding: 20px;
+                border-radius: 15px 15px 0px 0px;
+            }
+            .card {
+                backdrop-filter: blur(10px);
+                background: rgba(20, 20, 40, 0.65);
+                padding: 20px;
+                margin: 40px 20px;
+                border-radius: 15px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                position: relative;
+                z-index: 1;
+            }
+            .caja-planeta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .imagen-planetas img {
+                margin-left: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+                transition: transform 0.3s ease;
+            }
+            .imagen-planetas img:hover {
+                transform: scale(1.05);
+            }
+            .imagen img {
+                margin-top: 20px;
+                margin-left: 40px;
+                margin-right: 40px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+                transition: transform 0.3s ease;
+            }
+            .imagen img:hover {
+                transform: scale(1.05);
+            }
+            .punto {
+                position: absolute;
+                width: 3px;
+                height: 3px;
+                background: white;
+                border-radius: 50%;
+                z-index: 0;
+            }
+            .boton {
+                display: inline-block;
+                padding: 10px 20px;
+                background-color: #151461;
+                color: white;
+                text-decoration: none;
+                border-radius: 5px;
+                transition: background-color 0.3s ease;
+            }
+        </style>
+        <header>
+            <h1>SISTEMA SOLAR</h1>
+            <p style="color: #2e5c97;"><b>Francisco Borreguero Vergara 1ºY</b></p>
+            <nav>
+                <a href="_html_1.html">Historia</a>
+                <a href="index.html">Planetas</a>
+                <a href="_html_2.html">Asteroides y Cometas</a>
+                <a href="_html_3.html">Sol</a>
+                <a href="_html_4.html">Exploración espacial</a>
+            </nav>
+        </header>
+        <div class="card">
+            <font size="5">
+            <h1>Asteroides y Cometas</h1>
+            <h2>Asteroides</h2>
+            <ul>
+                <li>Son cuerpos rocosos o metálicos.</li>
+                <li>Giran alrededor del Sol.</li>
+                <li>La mayoría se encuentra entre Marte y Júpiter.</li>
+                <li>Son restos de la formación del Sistema Solar.</li>
+                <li>Varían mucho en tamaño.</li>
+            </ul>
+            <h2>Cometas</h2>
+            <ul>
+                <li>Están formados por hielo, polvo y roca.</li>
+                <li>Provienen de zonas lejanas del Sistema Solar.</li>
+                <li>Al acercarse al Sol, el calor produce una cola brillante.</li>
+                <li>La cola siempre apunta en dirección opuesta al Sol.</li>
+            </ul>
+            </font>
+        </div>
+        <script>
+            const cantidad=1000;
+            for(let i=0; i<cantidad; i++){
+
+                const punto=document.createElement('div');
+                punto.className='punto';
+                punto.style.left=Math.random()*document.documentElement.scrollWidth+'px';
+                punto.style.top=Math.random()*document.documentElement.scrollHeight+'px';
+                document.body.appendChild(punto);
+            }
+        </script>
+        <footer>
+            <p>&copy; 2026 Sistema Solar</p>
+        </footer>
+    </body>
+</html>
